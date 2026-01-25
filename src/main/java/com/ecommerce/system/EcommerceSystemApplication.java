@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class EconnerceSystemApplication {
+public class EcommerceSystemApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(EconnerceSystemApplication.class, args);
+		SpringApplication.run(EcommerceSystemApplication.class, args);
         System.out.println("hello");
 	}
 

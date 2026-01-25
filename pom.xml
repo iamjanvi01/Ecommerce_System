@@ -11,7 +11,7 @@
 	<groupId>com.ecommerce</groupId>
 	<artifactId>system</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>Econnerce_System</name>
+	<name>Ecommerce_System</name>
 	<description>Ecommerce System project</description>
 	<url/>
 	<licenses>
